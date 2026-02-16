@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy New Year 2026 - For My Love</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Audio Controls -->
+    <div class="audio-controls">
+      <button id="audioBtn" class="audio-btn" aria-label="Play Music">
+        <svg
+          class="play-icon"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+        >
+          <path d="M8 5v14l11-7z" />
+        </svg>
+        <svg
+          class="pause-icon hidden"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+        >
+          <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="bgMusic" loop>
+      <!-- Add your audio file here -->
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Scene 1: Intro -->
+      <div class="scene active" id="scene1">
+        <div class="scene-content">
+          <div class="envelope-container">
+            <div class="envelope pulse">
+              <svg
+                width="80"
+                height="80"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+            </div>
+          </div>
+          <p class="intro-text">Gửi người đặc biệt của anh...</p>
+          <button class="tap-hint">Chạm để mở</button>
+        </div>
+      </div>
+
+      <!-- Scene 2: Gratitude -->
+      <div class="scene" id="scene2">
+        <div class="scene-content">
+          <div class="glass-card">
+            <h2 class="title fade-in-line">Cảm Ơn Em</h2>
+            <div class="text-content">
+              <p class="fade-in-line" style="animation-delay: 0.3s">
+                Khoảnh khắc chuyển giao này, anh muốn dành lời cảm ơn đầu tiên
+                cho người đặc biệt nhất là em.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 0.6s">
+                Cảm ơn em một năm qua đã luôn bao dung, chịu đựng cả những tính
+                khí thất thường của anh những lúc anh áp lực vì bài vở, công
+                việc.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 0.9s">
+                Nếu không có sự dịu dàng của em làm điểm tựa bình yên, chắc năm
+                qua của anh đã khó khăn hơn rất nhiều.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 1.2s">
+                Anh thấy may mắn nhất là dù có bao nhiêu áp lực thi cử hay công
+                việc, quay đầu lại anh vẫn thấy có em ở đó động viên.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 1.5s">
+                Cảm ơn em vì đã là điểm tựa bình yên nhất của anh.
+              </p>
+            </div>
+          </div>
+          <button class="tap-hint">Chạm để tiếp tục</button>
+        </div>
+      </div>
+
+      <!-- Scene 3: Wish -->
+      <div class="scene" id="scene3">
+        <canvas id="fireworks"></canvas>
+        <div class="scene-content">
+          <div class="glass-card">
+            <h2 class="title fade-in-line">Chúc Mừng Năm Mới</h2>
+            <div class="text-content">
+              <p class="fade-in-line" style="animation-delay: 0.3s">
+                Năm mới Bính Ngọ, anh không mong gì cao sang, chỉ mong em luôn
+                bình an, vui vẻ và... vẫn tiếp tục nắm tay anh nhé.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 0.6s">
+                Anh chúc em năm mới thật nhiều sức khỏe, hạnh phúc.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 0.9s">
+                Và anh chúc cho <strong>"chúng mình"</strong> sẽ cùng nhau đi
+                qua mọi giông bão để có thể đạt được ước mơ của cả 2 mong muốn.
+              </p>
+              <p class="fade-in-line" style="animation-delay: 1.2s">
+                Trong mọi kế hoạch tương lai của anh, luôn có em.
+              </p>
+            </div>
+          </div>
+          <button class="tap-hint">Chạm để tiếp tục</button>
+        </div>
+      </div>
+
+      <!-- Scene 4: Finale -->
+      <div class="scene" id="scene4">
+        <div class="scene-content finale">
+          <div class="heart-container">
+            <svg
+              class="beating-heart"
+              width="100"
+              height="100"
+              viewBox="0 0 24 24"
+              fill="#FFD700"
+            >
+              <path
+                d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"
+              />
+            </svg>
+          </div>
+          <h1 class="finale-title">Happy New Year</h1>
+          <h2 class="finale-subtitle">My Love!</h2>
+          <p class="finale-text">Forever & Always</p>
+          <p class="year">2026</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
